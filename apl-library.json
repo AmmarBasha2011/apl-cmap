@@ -1,0 +1,20 @@
+{
+  "name": "cmap",
+  "package": "cmap",
+  "version": "1.0.0",
+  "title": "مكتبة cmap — مكتبة cmap للغة APL للغة APL",
+  "description": "مكتبة cmap للغة APL. كلمات عربية للغة APL تلف حزمة cmap.",
+  "entry": "cmap_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cmap"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cmap"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cmap"
+}
