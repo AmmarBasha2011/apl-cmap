@@ -3,7 +3,7 @@
  "package": "cmap",
  "version": "1.0.0",
  "title": "مكتبة cmap للغة APL",
- "description": "مكتبة cmap للغة APL. كلمات عربية للغة APL تلف حزمة cmap.",
+ "description": "خرائط ألوان علمية بأسماء عربية: من vispy وcubehelix وMATLAB.",
  "entry": "cmap_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
